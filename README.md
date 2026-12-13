@@ -13,13 +13,13 @@ claude plugin marketplace add invideoio/invideo-editor-claude-plugin
 claude plugin install invideo-editor@invideo-editor
 ```
 
-On first use Claude installs the [invideo CLI](https://github.com/invideoio/cli) with npm (or Homebrew or uv) and opens a browser tab for you to sign in.
+The plugin connects invideo's MCP server. On first use Claude opens a browser tab for you to sign in.
 
 ## Skills
 
 | Skill | For |
 |---|---|
-| `invideo` | Read first: how to connect, the work loop, cost, and every job type, from launch videos and ads to invitations and captions |
+| `invideo` | Read first: the studios (Edit, Design, Motion), the work loop, and every job type, from launch videos and ads to invitations and captions |
 | `invideo-media` | Uploads, stock, checking media, voice and music craft |
 | `invideo-timeline` | Frame math, tracks, keyframes, color, effects and the mix |
 | `invideo-pipeline` | Many videos from data, scripted runs, CI, several agents in one project |
@@ -32,7 +32,7 @@ On first use Claude installs the [invideo CLI](https://github.com/invideoio/cli)
 
 ## Docs
 
-The docs are at [docs.invideo.io](https://docs.invideo.io), with the references for the [CLI](https://docs.invideo.io/reference/cli) and the [edit operations](https://docs.invideo.io/reference/edit-operations).
+The docs are at [docs.invideo.io](https://docs.invideo.io), with the references for the [MCP tools](https://docs.invideo.io/reference/mcp-tools) and the [edit operations](https://docs.invideo.io/reference/edit-operations).
 
 ## License
 

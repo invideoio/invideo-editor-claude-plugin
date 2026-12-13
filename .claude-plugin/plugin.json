@@ -1,7 +1,7 @@
 {
   "name": "invideo-editor",
-  "version": "0.1.5",
-  "description": "Connect the agent you already use to invideo's editor. It trims, grades and mixes on your timeline while you watch every change land.",
+  "version": "0.2.0",
+  "description": "invideo's timeline editor, built for code to video: cut, caption, grade and mix, and watch every change land.",
   "author": {
     "name": "invideo",
     "email": "support@invideo.io"
@@ -11,6 +11,7 @@
   "license": "Apache-2.0",
   "keywords": [
     "invideo",
+    "code-to-video",
     "video",
     "video-editing",
     "timeline",

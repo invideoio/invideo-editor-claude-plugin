@@ -1,6 +1,6 @@
 {
   "name": "invideo-editor",
-  "description": "Skills that connect your agent to invideo's timeline editor.",
+  "description": "invideo skills for the timeline editor: cut, caption, grade and mix video, including code to video.",
   "owner": {
     "name": "invideo",
     "email": "support@invideo.io"
@@ -9,8 +9,8 @@
     {
       "name": "invideo-editor",
       "source": "./",
-      "description": "Connect the agent you already use to invideo's editor. It trims, grades and mixes on your timeline while you watch every change land.",
-      "version": "0.1.5"
+      "description": "invideo's timeline editor, built for code to video: cut, caption, grade and mix, and watch every change land.",
+      "version": "0.2.0"
     }
   ]
 }

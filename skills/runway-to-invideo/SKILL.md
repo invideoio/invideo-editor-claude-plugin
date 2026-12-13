@@ -5,7 +5,7 @@ description: "Use when the person has clips from Runway and wants a finished vid
 
 # Runway clips to invideo
 
-Read `/invideo` first.
+Read `/invideo` first; it has the call for every step.
 
 1. Upload the clips. Look at each one.
 2. Put them in order on a timeline. Trim each to its best part.
