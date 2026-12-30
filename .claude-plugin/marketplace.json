@@ -10,7 +10,7 @@
       "name": "invideo-editor",
       "source": "./",
       "description": "invideo's timeline editor, built for code to video: cut, caption, grade and mix, and watch every change land.",
-      "version": "0.2.0"
+      "version": "0.2.1"
     }
   ]
 }
