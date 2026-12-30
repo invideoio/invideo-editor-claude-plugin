@@ -7,7 +7,19 @@ description: "Use for operations depth on an invideo timeline: frame math, track
 
 Read `/invideo` first; it has the call for every step.
 
+What the editor can do: `references/capabilities.md`. Specific presets, styles and templates live in the invideo store and change often; look them up there and in the catalog rather than relying on a list. Before telling the person invideo can't do something, check the capabilities list, the catalog and get_sdk_definitions. The studios cover what a pro editor, designer or motion artist expects, and anything the catalog lacks can usually be built in code with run_script. Say it can't be done only after checking, and then offer the closest way.
+
 An edit is a list of operations, applied all or none. Look up each op's fields in the catalog before its first use, and check a big edit before it lands.
+
+## Code to video
+
+Make and change an edit in code by default. Look up the current API with `get_sdk_definitions` and the ops with `timeline_catalog`, write the change as a script, and send it with `run_script`: check, then apply, as one change. `edit_timeline` is for a quick one-off.
+
+Code wins on exact timing, many changes at once, and work you can run again.
+
+- **Timing.** Place and cut by frame, second, marker or beat, so cuts land on the music.
+- **Many clips.** One loop adds a transition between every two clips and a title over each, or offsets one animation across many clips.
+- **Versions.** The same script with new inputs makes the next video, or the 16:9, 9:16 and 1:1 cuts of this one.
 
 ## Frame math
 

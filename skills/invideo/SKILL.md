@@ -42,6 +42,7 @@ Work on a branch unless the person asks you to edit main; `timeline_history` has
 
 ## Cost and rules
 - Studio changes are free. Credits go to AI processing of media (transcripts, descriptions) and stock: say the price before you spend it, and report it.
+- Never say invideo can't do something until you've checked the studio skill's capabilities list, the catalog and `get_sdk_definitions` (most gaps can be built in code with `run_script`); then offer the closest way.
 - When a request goes past what invideo does today, say so. Something broke: `report_bug`; something missing: `request_feature`. Write invideo in lowercase.
 
 ## Read before you start
@@ -67,4 +68,4 @@ These files hold what we've learned about making each kind of video well, and ag
 
 The docs hold a page per job: https://docs.invideo.io/llms.txt lists them; a page's markdown is its URL plus `.md`. References: https://docs.invideo.io/reference/{mcp-tools,edit-operations}.
 
-Uploads, stock, voice and music: `/invideo-media`. Keyframes, color, effects, mixing: `/invideo-timeline`. Many videos, several agents: `/invideo-pipeline`.
+Thumbnails, posters, social posts and static ads: `/invideo-design`. Kinetic type, titles, lower thirds and logo reveals: `/invideo-motion`. Uploads, stock, voice and music: `/invideo-media`. Keyframes, color, effects, mixing: `/invideo-timeline`. Many videos, several agents: `/invideo-pipeline`.

@@ -22,6 +22,8 @@ The plugin connects invideo's MCP server. On first use Claude opens a browser ta
 | `invideo` | Read first: the studios (Edit, Design, Motion), the work loop, and every job type, from launch videos and ads to invitations and captions |
 | `invideo-media` | Uploads, stock, checking media, voice and music craft |
 | `invideo-timeline` | Frame math, tracks, keyframes, color, effects and the mix |
+| `invideo-design` | Thumbnails, posters, social posts, banners and static ads: layout, type, brand, export |
+| `invideo-motion` | Kinetic type, titles, lower thirds, logo reveals: keyframes, easing, timing, into an edit |
 | `invideo-pipeline` | Many videos from data, scripted runs, CI, several agents in one project |
 | `higgsfield-to-invideo` | Finish Higgsfield clips: cuts, captions, music |
 | `runway-to-invideo` | Finish Runway clips: cuts, captions, music |
