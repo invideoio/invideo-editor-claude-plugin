@@ -16,7 +16,7 @@ A typeface is an actor; the motion has to suit the casting. A thin serif cannot 
 
 **Rhythm.** Design to the beat. Sync most text to the phrase and save word hits for accents. A word should be readable on the hit, so it starts a few frames early. Don't hit every beat; leave rests and instrumentals empty.
 
-**Motion.** Easing and timing live in `/invideo-timeline`.
+**Motion.** Easing and timing live in `/invideo-editor`.
 
 **Reading.** Count the hold from the moment the text is still. Read it aloud twice; that is the minimum. Break lines on sense, never an article from its noun or a verb from its "not".
 

@@ -56,5 +56,5 @@ Render one frame, or a filmstrip across the composition. Look at the first and l
 ## Export, and into an edit
 
 - Export the composition as an MP4, or one frame as a PNG. An MP4 answers at once; follow it until it completes, then read its file.
-- Into a video: add the exported MP4 to the edit's timeline and place it in Edit (the invideo-timeline skill). The MP4 carries its background: right for intros, title cards and stingers. A title over footage can also be built on the timeline itself.
+- Into a video: add the exported MP4 to the edit's timeline and place it in Edit (the invideo-editor skill). The MP4 carries its background: right for intros, title cards and stingers. A title over footage can also be built on the timeline itself.
 - Stills: the invideo-design skill.

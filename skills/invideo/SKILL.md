@@ -68,4 +68,4 @@ These files hold what we've learned about making each kind of video well, and ag
 
 The docs hold a page per job: https://docs.invideo.io/llms.txt lists them; a page's markdown is its URL plus `.md`. References: https://docs.invideo.io/reference/{mcp-tools,edit-operations}.
 
-Thumbnails, posters, social posts and static ads: `/invideo-design`. Kinetic type, titles, lower thirds and logo reveals: `/invideo-motion`. Uploads, stock, voice and music: `/invideo-media`. Keyframes, color, effects, mixing: `/invideo-timeline`. Many videos, several agents: `/invideo-pipeline`.
+Thumbnails, posters, social posts and static ads: `/invideo-design`. Kinetic type, titles, lower thirds and logo reveals: `/invideo-motion`. Uploads, stock, voice and music: `/invideo-media`. Keyframes, color, effects, mixing: `/invideo-editor`. Many videos, several agents: `/invideo-pipeline`.

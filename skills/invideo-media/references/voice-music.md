@@ -16,7 +16,7 @@ Viewers credit the picture for what the sound did, so sound works best when nobo
 
 **In and out.** Start music at a turn, not at the top of a scene, and on a decision, not a slow fade. Under a voice, fade up so the middle of the fade lands on the first word. Pull the music out just before the line that matters. After a big line, let the music play alone for 4 to 7 seconds, with a change in it as the voice ends. Never end cold under speech, and no neat rimshot ending. In comedy, music comes after the punchline.
 
-**Mix.** Levels, ducking and loudness live in `/invideo-timeline`.
+**Mix.** Levels, ducking and loudness live in `/invideo-editor`.
 
 **Effects.** Few and specific. One chosen detail beats six layers of ambience. Never library clichés: a hawk over every mountain, a beep on every keypress, a whoosh on every cut. Silence is room tone, never dead air, and it lands after sound.
 

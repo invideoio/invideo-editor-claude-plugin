@@ -21,4 +21,4 @@ Probe, filmstrip and waveform every file. Stock comes as a watermarked preview; 
 | The need | Read |
 |---|---|
 | Voice-over, music, sound effects, dialogue cleanup | `references/voice-music.md` |
-| Mixing, ducking, loudness | `/invideo-timeline` |
+| Mixing, ducking, loudness | `/invideo-editor` |

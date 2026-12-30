@@ -16,7 +16,7 @@ Delivery is the last edit. Every file will be re-encoded, shrunk to a thumbnail,
 
 **One master, many versions.** The master is clean: no platform crops, no squashed loudness. Keep text and captions on their own tracks so a textless version is one export away; every re-cut, new language or new end card starts there.
 
-**Sound.** Loudness for delivery lives in `/invideo-timeline`.
+**Sound.** Loudness for delivery lives in `/invideo-editor`.
 
 **Check the file.** Watch it top to bottom on the device it is made for: sound off for social, picture off for audio, with `references/check-your-video.md`.
 

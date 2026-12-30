@@ -14,7 +14,7 @@ Where each cut will run, and what the frame has to fit.
 | App Store | App preview | Portrait or landscape, at the size for each device | | 15 to 30 s; the poster frame defaults to 5 s in |
 | CTV | Spot | 16:9, 1920×1080 | Text inside the center 90% (title safe) | 15 s or 30 s |
 
-Loudness for each destination: `/invideo-timeline`.
+Loudness for each destination: `/invideo-editor`.
 
 ## AI disclosure
 
